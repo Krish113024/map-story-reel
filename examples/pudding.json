@@ -1,0 +1,31 @@
+{
+  "place": "Pudding Bay",
+  "flag": "#e77724",
+  "pinColor": "#044f69",
+  "duration": 16,
+  "land": "#80b276",
+  "pins": [[-112, -19], [85, 5], [-61, 32]],
+  "coast": "M-160 8 Q-145 -77 -93 -72 Q-62 -117 -20 -82 Q33 -104 69 -71 Q123 -79 147 -26 L154 4 Q134 45 114 47 Q98 92 65 70 Q49 55 55 28 Q70 -22 7 -19 Q-42 -14 -18 36 Q-4 105 -75 76 Q-182 58 -160 8Z",
+  "shots": [
+    {"at": 0, "scene": "ocean", "from": 1.47, "to": 0.94},
+    {"at": 1.79, "scene": "ocean", "from": 0.94, "to": 1.05, "question": "?"},
+    {"at": 3.65, "scene": "stats", "rows": [[0, 7, "Maps", null], [1.42, 12, "Experts", null], [2.99, 0, "Proof", null]], "from": 0.49, "to": 0.45},
+    {"at": 8.12, "scene": "deep", "from": 0.52, "to": 1.04},
+    {"at": 9.74, "scene": "room", "speaker": 0, "text": "Who drew this map?", "cast": [0, 1, 2, 3, 4]},
+    {"at": 11.14, "scene": "room", "speaker": 1, "text": "I did, sir.", "cast": [0, 1, 2, 3, 4]},
+    {"at": 12.25, "scene": "room", "speaker": 0, "text": "And the bay?", "cast": [0, 1, 2, 3, 4]},
+    {"at": 13.55, "scene": "room", "speaker": 1, "text": "That’s a coffee stain.", "cast": [0, 1, 2, 3, 4]},
+    {"at": 15.16, "scene": "outside", "id": 1}
+  ],
+  "lines": [
+    [0, "How did an entire bay disappear overnight?"],
+    [3.65, "Seven maps."],
+    [5.07, "Twelve experts."],
+    [6.64, "Zero proof."],
+    [8.12, "Then someone asked."],
+    [9.74, "Who drew this map?"],
+    [11.14, "I did, sir."],
+    [12.25, "And the bay?"],
+    [13.55, "That's a coffee stain."]
+  ]
+}

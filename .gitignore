@@ -1,0 +1,7 @@
+node_modules/
+*.mp4
+*.wav
+*.tmp
+.DS_Store
+kokoro.onnx
+voices.bin

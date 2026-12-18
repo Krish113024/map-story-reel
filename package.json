@@ -1,0 +1,1 @@
+{"name":"map-story-reel","version":"1.0.0","type":"module","private":true,"scripts":{"render":"node scripts/make.mjs"},"dependencies":{"puppeteer-core":"24.25.0"}}
